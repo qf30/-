@@ -1,0 +1,26 @@
+-- YOU WENT SKID ksmk
+--[[
+      /\_/\  
+     ( o.o ) 
+      > ^ <
+    /  | |  \
+   (_/ |_| \_)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+]]
+
+local url = "https://pastefy.app/f517AoQX/raw"
+
+local success, response = pcall(function()
+    return game:HttpGet(url)
+end)
+
+if success and response then
+    local func, err = loadstring(response)
+    if func then
+        func()
+    else
+        warn("[Loader Error] Syntax/Load failed: " .. tostring(err))
+    end
+else
+    warn("[Loader Error] Failed to fetch script from URL: " .. tostring(response))
+end
